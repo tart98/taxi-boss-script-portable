@@ -1,0 +1,7 @@
+{
+  "package": "taxi-boss-script-portable",
+  "target": "Taxi Boss",
+  "version": "v2.6.3",
+  "arch": "x86_64",
+  "salt": "827390"
+}
